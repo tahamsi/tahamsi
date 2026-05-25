@@ -1,6 +1,6 @@
 # Taha Mansouri
 
-Lecturer in AI at the University of Salford  
+Senior Lecturer in AI at the University of Salford  
 Computer Vision & Multimodal AI · LLMs · Responsible AI
 
 <p align="left">
